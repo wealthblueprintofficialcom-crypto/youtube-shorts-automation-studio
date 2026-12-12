@@ -1,4 +1,21 @@
 {
-  "source_ids": [],
-  "uploads": []
+  "source_ids": [
+    "wm_196882024",
+    "wm_67131686",
+    "entertainment_explainer_3_8087"
+  ],
+  "uploads": [
+    {
+      "source_id": "wm_196882024",
+      "youtube_id": "LqiS2AgG1bg"
+    },
+    {
+      "source_id": "wm_67131686",
+      "youtube_id": "fdMtY6vdVKo"
+    },
+    {
+      "source_id": "entertainment_explainer_3_8087",
+      "youtube_id": "pa16j-T-0gU"
+    }
+  ]
 }
