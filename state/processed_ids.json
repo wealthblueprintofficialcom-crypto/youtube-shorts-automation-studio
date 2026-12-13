@@ -2,7 +2,10 @@
   "source_ids": [
     "wm_196882024",
     "wm_67131686",
-    "entertainment_explainer_3_8087"
+    "entertainment_explainer_3_8087",
+    "entertainment_explainer_4_2585",
+    "entertainment_explainer_5_414",
+    "entertainment_explainer_6_1658"
   ],
   "uploads": [
     {
@@ -16,6 +19,18 @@
     {
       "source_id": "entertainment_explainer_3_8087",
       "youtube_id": "pa16j-T-0gU"
+    },
+    {
+      "source_id": "entertainment_explainer_4_2585",
+      "youtube_id": "Dc6kq_pNxMc"
+    },
+    {
+      "source_id": "entertainment_explainer_5_414",
+      "youtube_id": "4fSVm0pkuy8"
+    },
+    {
+      "source_id": "entertainment_explainer_6_1658",
+      "youtube_id": "5hvP_BXosjU"
     }
   ]
 }
