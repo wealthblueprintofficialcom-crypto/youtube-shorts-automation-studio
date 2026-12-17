@@ -14,7 +14,10 @@
     "entertainment_explainer_12_9553",
     "entertainment_explainer_13_7697",
     "entertainment_explainer_14_6735",
-    "entertainment_explainer_15_1715"
+    "entertainment_explainer_15_1715",
+    "entertainment_explainer_16_9046",
+    "entertainment_explainer_17_6046",
+    "entertainment_explainer_18_7763"
   ],
   "uploads": [
     {
@@ -76,6 +79,18 @@
     {
       "source_id": "entertainment_explainer_15_1715",
       "youtube_id": "lzbkF0Mfofs"
+    },
+    {
+      "source_id": "entertainment_explainer_16_9046",
+      "youtube_id": "Oo5yRd6C4Sc"
+    },
+    {
+      "source_id": "entertainment_explainer_17_6046",
+      "youtube_id": "3TOa31D_r2M"
+    },
+    {
+      "source_id": "entertainment_explainer_18_7763",
+      "youtube_id": "16hT9T2Uqzs"
     }
   ]
 }
